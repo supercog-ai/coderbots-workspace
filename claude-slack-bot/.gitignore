@@ -1,0 +1,14 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+# Bridge runtime state/logs (written in the codespace)
+.ably-*.json
+.ably-*.json.tmp
+.sessions.json
+.sessions.json.tmp
+bridge.log
+logserver.log
+supervisord.log
